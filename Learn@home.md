@@ -3,4 +3,4 @@ Learn@Home est une application qui met en relation des enfants en difficulté sc
 
 A partir des besoins du client, définis lors d'une première réunion, j'ai créé une documentation Github contenant pour chaque page de l'application : l'objectif de la page, les questions que je dois préciser avec le client, les composants essentiels qui doivent être développés, des user stories et un diagramme des cas d'usage réalisés avec Draw.io.
 
-J'ai également réalisé avec Figma les maquette dynamique de chaque fonctionnalité . Enfin, j'ai d'ors et déjà commencé à remplir un projet Github (Kanban)  avec les user stories à réaliser en mode agile.
+J'ai également réalisé avec Figma les maquettes dynamique de chaque fonctionnalité . Enfin, j'ai d'ors et déjà commencé à remplir un projet Github (Kanban)  avec les user stories à réaliser en mode agile.
