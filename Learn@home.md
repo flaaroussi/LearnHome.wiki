@@ -6,4 +6,5 @@ A partir des besoins du client, définis lors d'une première réunion, j'ai cr�
 J'ai également réalisé avec Figma les maquettes dynamique de chaque fonctionnalité . Enfin, j'ai d'ors et déjà commencé à remplir un projet Github (Kanban)  avec les user stories à réaliser en mode agile.
 
 ## Fonctionnalités
-1. 
+1. [Inscription & connexion](test)
+
