@@ -9,7 +9,7 @@ J'ai également réalisé avec Figma les maquettes dynamique de chaque fonctionn
 1. [Inscription & connexion](Inscription-&-connexion)
 2. [Tableau de bord](Tableau-de-bord)
 3. [Gestion des tâches](Gestion-des-tâches)
-4. [Gestion des évènements](event)
+4. [Gestion des évènements](Gestion-des-évènements)
 5. [Chat](chat)
 
 
